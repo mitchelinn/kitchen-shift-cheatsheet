@@ -43,3 +43,43 @@ US-style:
 - Tipped employees can pool tips with other tipped roles (servers, runners, bussers, bartenders).
 - Tips cannot be shared with managers or owners.
 - Some states allow tip credit (lower hourly wage offset by tips); others require full minimum wage plus tips.
+
+Pool calculation (point system):
+
+```
+employee_share = total_pool * (employee_points / sum_of_points)
+```
+
+Common point weights:
+
+| Role     | Points |
+|----------|--------|
+| Server   | 10     |
+| Bartender| 8      |
+| Runner   | 5      |
+| Busser   | 4      |
+| Host     | 2      |
+
+## Break rules (US, common patterns)
+
+| Shift length | Meal break | Rest break |
+|--------------|------------|------------|
+| < 5 hours    | none required | varies   |
+| 5 – 10 hours | 30 min unpaid | 10 min paid every 4h |
+| > 10 hours   | second 30 min | as above |
+
+California is stricter: 5h triggers meal break, 10h triggers a second one, with 1-hour penalty pay if missed. Always check state law.
+
+## Overtime trigger
+
+Federal (FLSA): > 40 hours in a workweek = 1.5x pay.
+
+State variants:
+
+- California: > 8 hours/day, > 40 hours/week, 2x after 12h/day or 7th consecutive day.
+- Alaska, Nevada, Colorado: daily overtime variants.
+- Most other states: weekly only.
+
+## Common scheduling mistakes
+
+1. **Stacking openers without staggers.** Two cooks at 6am when prep doesn't need both until 7am wastes 1 hour of labor each.
