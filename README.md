@@ -83,3 +83,35 @@ State variants:
 ## Common scheduling mistakes
 
 1. **Stacking openers without staggers.** Two cooks at 6am when prep doesn't need both until 7am wastes 1 hour of labor each.
+2. **No "anchor" closer.** A senior closer who can break a tie when the GM is gone prevents bad calls.
+3. **Underestimating receiving days.** Truck days need an extra hand for 2 hours.
+4. **Ignoring requested time off until publish.** Causes last-minute trades.
+5. **Same closer 5 nights a week.** Burns out fast; rotate.
+
+## Useful formulas
+
+```
+hourly_revenue_per_labor_hour = revenue / total_hours_worked
+covers_per_server_hour        = covers / server_hours
+sales_per_labor_hour (SPLH)   = sales / total_labor_hours
+```
+
+SPLH benchmarks (rough, full-service):
+
+| Daypart  | SPLH target |
+|----------|-------------|
+| Lunch    | $80 – $120  |
+| Dinner   | $90 – $140  |
+| Brunch   | $70 – $110  |
+
+Below target → cut a position. Above target → service is suffering, add a runner.
+
+## References
+
+- [FLSA Overtime](https://www.dol.gov/agencies/whd/overtime) — US federal overtime rules.
+- [California Meal & Rest Periods](https://www.dir.ca.gov/dlse/faq_mealperiods.htm) — state-level reference.
+- [Restaurant Industry Statistics (NRA)](https://restaurant.org/research-and-media/research/industry-statistics/) — labor benchmarks.
+
+## License
+
+[MIT](LICENSE).
